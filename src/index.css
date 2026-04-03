@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 80 15% 96%;
+    --foreground: 80 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 80 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 80 10% 10%;
+
+    --primary: 85 40% 22%;
+    --primary-foreground: 60 20% 95%;
+
+    --secondary: 80 20% 92%;
+    --secondary-foreground: 85 40% 22%;
+
+    --muted: 80 10% 91%;
+    --muted-foreground: 80 5% 42%;
+
+    --accent: 80 20% 90%;
+    --accent-foreground: 85 40% 18%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 80 12% 86%;
+    --input: 80 12% 86%;
+    --ring: 85 40% 22%;
+
+    --radius: 0.75rem;
+
+    --hero-overlay: linear-gradient(to bottom, hsla(85, 40%, 12%, 0.65), hsla(85, 40%, 8%, 0.85));
+    --shadow-card: 0 4px 20px -4px hsla(85, 30%, 15%, 0.1);
+    --shadow-elevated: 0 10px 40px -10px hsla(85, 30%, 15%, 0.18);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground font-tajawal;
+  }
+}
